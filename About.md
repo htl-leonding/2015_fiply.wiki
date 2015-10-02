@@ -1,7 +1,7 @@
 Thesis work, HTL-Leonding, 2015.
 
-Project Manager: Daniel Bersenkowitsch.
+Project Manager/Programmer: Daniel Bersenkowitsch.
 
-Runtime Programmer: Andreas Denkmayr
+Lead Programmer: Andreas Denkmayr
 
-Meta Programmer: Gerald Irsiegler
+Community Manager/Programmer: Gerald Irsiegler
